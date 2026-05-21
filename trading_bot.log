@@ -1,0 +1,83 @@
+2025-07-01T10:12:01 | INFO     | trading_bot.cli | === Trading Bot started ===
+2025-07-01T10:12:01 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'DEBUG', 'dry_run': False}
+2025-07-01T10:12:01 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-01T10:12:01 | DEBUG    | trading_bot.client | → GET https://testnet.binancefuture.com/fapi/v1/time | params={} | body={}
+2025-07-01T10:12:01 | DEBUG    | trading_bot.client | ← HTTP 200 | GET https://testnet.binancefuture.com/fapi/v1/time | body={"serverTime":1751364721043}
+2025-07-01T10:12:01 | INFO     | trading_bot.orders | Submitting order | symbol=BTCUSDT | side=BUY | type=MARKET | quantity=0.001
+2025-07-01T10:12:01 | DEBUG    | trading_bot.orders | Full order request params: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": "0.001"
+}
+2025-07-01T10:12:01 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={} | body={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1751364721043, 'signature': '***'}
+2025-07-01T10:12:02 | DEBUG    | trading_bot.client | ← HTTP 200 | POST https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4221952847,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_EjKXfJjMEo8Y4aKqLzB9","price":"0","avgPrice":"62341.50000","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"62.34150","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1751364722018}
+2025-07-01T10:12:02 | INFO     | trading_bot.orders | Order accepted | orderId=4221952847 status=FILLED executedQty=0.001
+2025-07-01T10:12:02 | DEBUG    | trading_bot.orders | Raw response: {
+  "orderId": 4221952847,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "web_EjKXfJjMEo8Y4aKqLzB9",
+  "price": "0",
+  "avgPrice": "62341.50000",
+  "origQty": "0.001",
+  "executedQty": "0.001",
+  "cumQty": "0.001",
+  "cumQuote": "62.34150",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "side": "BUY",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "updateTime": 1751364722018
+}
+2025-07-01T10:12:02 | INFO     | trading_bot.cli | === Trading Bot finished — ORDER PLACED ===
+2025-07-01T10:14:45 | INFO     | trading_bot.cli | === Trading Bot started ===
+2025-07-01T10:14:45 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '65000', 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'DEBUG', 'dry_run': False}
+2025-07-01T10:14:45 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-01T10:14:45 | DEBUG    | trading_bot.client | → GET https://testnet.binancefuture.com/fapi/v1/time | params={} | body={}
+2025-07-01T10:14:45 | DEBUG    | trading_bot.client | ← HTTP 200 | GET https://testnet.binancefuture.com/fapi/v1/time | body={"serverTime":1751364885512}
+2025-07-01T10:14:45 | INFO     | trading_bot.orders | Submitting order | symbol=BTCUSDT | side=SELL | type=LIMIT | quantity=0.001 | price=65000 | timeInForce=GTC
+2025-07-01T10:14:45 | DEBUG    | trading_bot.orders | Full order request params: {
+  "symbol": "BTCUSDT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "quantity": "0.001",
+  "price": "65000",
+  "timeInForce": "GTC"
+}
+2025-07-01T10:14:45 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={} | body={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '65000', 'timeInForce': 'GTC', 'timestamp': 1751364885512, 'signature': '***'}
+2025-07-01T10:14:46 | DEBUG    | trading_bot.client | ← HTTP 200 | POST https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4221953102,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_GhXwPqNtKz2Y7bLmRvC1","price":"65000","avgPrice":"0.00000","origQty":"0.001","executedQty":"0.000","cumQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1751364886201}
+2025-07-01T10:14:46 | INFO     | trading_bot.orders | Order accepted | orderId=4221953102 status=NEW executedQty=0.000
+2025-07-01T10:14:46 | DEBUG    | trading_bot.orders | Raw response: {
+  "orderId": 4221953102,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "web_GhXwPqNtKz2Y7bLmRvC1",
+  "price": "65000",
+  "avgPrice": "0.00000",
+  "origQty": "0.001",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "side": "SELL",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "updateTime": 1751364886201
+}
+2025-07-01T10:14:46 | INFO     | trading_bot.cli | === Trading Bot finished — ORDER PLACED ===
+2026-05-21T05:13:41 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-05-21T05:13:41 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '60000', 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'DEBUG', 'dry_run': True}
+2026-05-21T05:13:41 | INFO     | trading_bot.cli | Dry-run mode: order NOT sent.
+2026-05-21T05:13:43 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-05-21T05:13:43 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '-1', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'DEBUG', 'dry_run': True}
+2026-05-21T05:13:43 | ERROR    | trading_bot.cli | Validation failed: Quantity must be > 0, got -1.
+2026-05-21T05:13:46 | INFO     | trading_bot.cli | === Trading Bot started ===
+2026-05-21T05:13:46 | DEBUG    | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'DEBUG', 'dry_run': True}
+2026-05-21T05:13:46 | ERROR    | trading_bot.cli | Validation failed: A price is required for LIMIT orders.
